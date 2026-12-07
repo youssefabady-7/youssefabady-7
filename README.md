@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1B0033,50:4B0082,100:00C2FF&height=210&section=header&text=Youssef%20Abady&fontSize=58&fontColor=FFFFFF&fontAlignY=32&animation=twinkling&desc=AI%2FML%20Engineer%20%C2%B7%20Python%20Developer%20%C2%B7%20CS%20Student&descAlignY=54&descSize=18" alt="Youssef Abady" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1B0033,50:4B0082,100:00C2FF&height=210&section=header&text=Youssef%20Abady&fontSize=58&fontColor=FFFFFF&fontAlignY=32&desc=AI%2FML%20Engineer%20%C2%B7%20Python%20Developer%20%C2%B7%20CS%20Student&descAlignY=54&descSize=18" alt="Youssef Abady" />
 
 <a href="https://github.com/youssefabady-7">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=00C2FF&center=true&vCenter=true&width=680&lines=Computer+Science+student+at+Alexandria+University;I+build+AI+applications+with+Python;RAG+%7C+Embeddings+%7C+Vector+search+%7C+Agents;I+like+shipping+complete+products%2C+not+demos" alt="Typing SVG" />
@@ -35,7 +35,7 @@ I'm a Computer Science student at the Faculty of Science, Alexandria University 
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=py,java,js,html,css,fastapi,streamlit,docker,redis,postgres,git,github,linux,vscode,aws&theme=dark&perline=8" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=py,java,js,html,css,fastapi,streamlit,docker,redis,postgres,git,github,linux,vscode,aws&theme=dark&perline=5" alt="Tech stack" />
 
 <br/><br/>
 
@@ -119,4 +119,4 @@ Document assistant for brand material: hybrid retrieval over embedded documents,
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00C2FF,50:4B0082,100:1B0033&height=130&section=footer&text=Thanks%20for%20stopping%20by&fontSize=22&fontColor=FFFFFF&fontAlignY=72&animation=twinkling" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00C2FF,50:4B0082,100:1B0033&height=130&section=footer&text=Thanks%20for%20stopping%20by&fontSize=22&fontColor=FFFFFF&fontAlignY=72" alt="" />
