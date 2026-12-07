@@ -18,25 +18,18 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:4B0082,100:00C2FF&height=2&section=header" alt="" />
 
-## 👋 About me
+<img src="assets/profile.jpg" width="180" align="right" alt="Youssef Abady" />
 
-<table>
-  <tr>
-    <td width="70%" valign="top">
+## 👋 About me
 
 I'm a Computer Science student at the Faculty of Science, Alexandria University (expected graduation 2028), based in Egypt. I build practical Python applications with a focus on AI/ML, especially NLP, semantic retrieval and document-based question answering.
 
-- 🤖 &nbsp;**Focus:** LLM applications, RAG pipelines, embeddings and vector search
-- 🧱 &nbsp;**I build end to end:** backend, UI, data, deployment and docs
-- 📚 &nbsp;**Currently learning:** agentic workflows, evaluation, and cloud basics on AWS
-- ✍️ &nbsp;**How I work:** ship something real, then make it better
+- 🤖 **Focus:** LLM applications, RAG pipelines, embeddings and vector search
+- 🧱 **I build end to end:** backend, UI, data, deployment and docs
+- 📚 **Currently learning:** agentic workflows, evaluation, and cloud basics on AWS
+- ✍️ **How I work:** ship something real, then make it better
 
-    </td>
-    <td width="30%" align="center">
-      <img src="assets/profile.jpg" width="190" alt="Youssef Abady" />
-    </td>
-  </tr>
-</table>
+<br clear="right" />
 
 ## 🧰 Tech stack
 
@@ -72,52 +65,36 @@ I'm a Computer Science student at the Faculty of Science, Alexandria University 
 
 ## 🚀 Featured projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-
 ### 🛍️ [RLVNT Store](https://github.com/youssefabady-7/rlvnt-store)
-Full e-commerce storefront for a streetwear brand, with an AI shopping assistant that answers in Egyptian Arabic and English using only the store's own catalogue and policies, checks prices and discounts in code, and hands off to WhatsApp when it isn't sure.
+
+Full e-commerce storefront for a streetwear brand, with an AI shopping assistant that answers in Egyptian Arabic and English using only the store's own catalogue and policies. Prices and discounts are checked in code, and the assistant hands off to WhatsApp when it isn't sure.
 
 `Python` · `FastAPI` · `Redis` · `Docker` · `LLM fallback chain`
 
-    </td>
-    <td width="50%" valign="top">
-
 ### 📚 [Study Buddy](https://github.com/youssefabady-7/Study-Buddy)
-Team-built study workspace: upload course PDFs and get grounded chat answers, generated flashcards, multiple-choice quizzes and optional spoken replies. Text is chunked, embedded and retrieved with FAISS before any answer is generated.
 
-`Streamlit` · `FAISS` · `MiniLM` · `Groq` · `TTS`
+Team-built study workspace: upload course PDFs and get chat answers grounded in the retrieved passages, generated flashcards, multiple-choice quizzes, and optional spoken replies.
 
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
+`Streamlit` · `FAISS` · `Sentence Transformers` · `Groq` · `TTS` · [Live demo](https://stadybuddy77.streamlit.app/)
 
 ### ✈️ [VoyageAI](https://github.com/youssefabady-7/VoyageAI)
-AI travel agent that plans trips in a chat interface, with a small Node server in front of it.
 
-`HTML` · `JavaScript` · `Node.js`
-&nbsp;·&nbsp; [Live demo](https://voyageai8854.vercel.app)
+AI travel agent that plans a trip through a chat interface, with a small Node server in front of it.
 
-    </td>
-    <td width="50%" valign="top">
+`HTML` · `JavaScript` · `Node.js` · [Live demo](https://voyageai8854.vercel.app)
 
 ### 🧠 [Brand-mind2](https://github.com/youssefabady-7/Brand-mind2)
-Document assistant for brand material: hybrid retrieval over embedded docs, an orchestrator, and a FastAPI/Streamlit front end.
+
+Document assistant for brand material: hybrid retrieval over embedded documents, an orchestrator, and a FastAPI/Streamlit front end.
 
 `Python` · `Embeddings` · `ChromaDB` · `FastAPI`
-
-    </td>
-  </tr>
-</table>
 
 <details>
 <summary><b>More repositories</b></summary>
 
 <br/>
 
-- 🧮 **[Expression Simulator](https://github.com/youssefabady-7/Data-structure)** — Java data structures project: infix → postfix conversion, evaluation, expression trees, and hash table collision-resolution methods.
+- 🧮 **[Expression Simulator](https://github.com/youssefabady-7/Data-structure)** — Java data structures project: infix to postfix conversion, evaluation, expression trees, and hash table collision-resolution methods.
 - 💼 **[Personal portfolio](https://github.com/youssefabady-7/portfolio)** — Python and Streamlit portfolio site with custom sections and styling. [Live](https://youssefabady8854.streamlit.app/)
 - 🗂️ **[TOC Final Project](https://github.com/youssefabady-7/TOCFINALPROJECT-)** — Theory of Computation course project in Java.
 
