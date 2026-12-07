@@ -59,8 +59,8 @@ I'm a Computer Science student at the Faculty of Science, Alexandria University 
 
 <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=youssefabady-7&theme=tokyonight" alt="Contribution summary" />
 
-<img width="49%" src="https://streak-stats.demolab.com?user=youssefabady-7&theme=tokyonight&hide_border=true" alt="Streak" />
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=youssefabady-7&theme=tokyonight" alt="Most used language" />
+<img width="49%" align="top" src="https://streak-stats.demolab.com?user=youssefabady-7&theme=tokyonight&hide_border=true" alt="Streak" />
+<img width="49%" align="top" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=youssefabady-7&theme=tokyonight" alt="Most used language" />
 
 </div>
 
